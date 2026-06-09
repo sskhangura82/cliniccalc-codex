@@ -1,0 +1,1 @@
+{"name":"ClinicCalc","short_name":"ClinicCalc","description":"Offline clinical calculator reference aid.","start_url":"/","display":"standalone","background_color":"#f7f5ef","theme_color":"#f7f5ef","lang":"en","scope":"/","icons":[{"src":"/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
